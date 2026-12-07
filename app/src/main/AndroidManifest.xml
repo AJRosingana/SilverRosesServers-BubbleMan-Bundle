@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Strictly required to post Android Bubbles via NotificationCompat.BubbleMetadata on API 33+ -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".BubbleScopeApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:resizeableActivity="true"
+        android:theme="@style/Theme.MyApplication">
+
+        <!-- Primary Surface: isolated taskAffinity and split-screen resilient configChanges -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:launchMode="singleTask"
+            android:resizeableActivity="true"
+            android:taskAffinity="com.aistudio.bubblescope.primary"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation"
+            android:theme="@style/Theme.MyApplication">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Isolated Bubble Surface: embedded, own taskAffinity, documentLaunchMode=always so
+             opening or closing the Bubble NEVER supersedes or finishes MainActivity -->
+        <activity
+            android:name=".bubble.BubbleSurfaceActivity"
+            android:allowEmbedded="true"
+            android:autoRemoveFromRecents="true"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation"
+            android:documentLaunchMode="always"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:label="@string/bubble_shortcut_label"
+            android:resizeableActivity="true"
+            android:taskAffinity="com.aistudio.bubblescope.bubble.sandbox"
+            android:theme="@style/Theme.MyApplication" />
+
+    </application>
+
+</manifest>

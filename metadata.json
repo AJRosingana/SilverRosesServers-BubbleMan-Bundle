@@ -1,0 +1,6 @@
+{
+  "name": "BubbleScope",
+  "description": "Isolates Android Bubbles from Primary and Background Compute lifecycles with a non-superseding permission arbiter, split-screen workbench, and resilient compute engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

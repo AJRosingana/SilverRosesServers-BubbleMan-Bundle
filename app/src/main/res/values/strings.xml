@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">BubbleScope</string>
+    <string name="app_tagline">Non-Superseding Bubble, Split-Screen &amp; Compute Isolation</string>
+
+    <!-- Navigation -->
+    <string name="nav_arbiter">Arbiter</string>
+    <string name="nav_split">Split-Screen</string>
+    <string name="nav_compute">Compute</string>
+    <string name="nav_policy">Policy</string>
+
+    <!-- Primary Actions -->
+    <string name="action_launch_bubble">Launch System Bubble</string>
+    <string name="action_open_bubble_window">Open Isolated Bubble</string>
+    <string name="action_simulate_lower_permissive">Test Lower-Permissive Close</string>
+    <string name="action_bubble_settings">Bubble Settings</string>
+    <string name="action_launch_adjacent">Open Adjacent Split Pane</string>
+    <string name="action_grant_notifications">Enable Notifications</string>
+    <string name="action_spawn_job">Spawn Job</string>
+    <string name="action_pause_all">Pause All</string>
+    <string name="action_resume_all">Resume All</string>
+    <string name="action_clear_log">Clear Trace</string>
+    <string name="action_close_bubble_isolated">Close Bubble Safely</string>
+    <string name="action_handoff_primary">Return to Primary</string>
+    <string name="action_trigger_downgrade">Simulate Sandbox Teardown</string>
+
+    <!-- Bubble Notifications -->
+    <string name="bubble_channel_name">Isolated Bubble Surfaces</string>
+    <string name="bubble_channel_desc">Non-superseding floating bubble channels decoupled from primary and background compute tasks.</string>
+    <string name="bubble_shortcut_label">BubbleScope Sandbox</string>
+    <string name="bubble_person_name">Bubble Sandbox</string>
+    <string name="bubble_notification_title">Isolated Bubble Active</string>
+    <string name="bubble_notification_text">Running in lower-permissive sandbox. Primary task and background compute stay protected.</string>
+
+    <!-- Section Headings -->
+    <string name="section_topology">Surface Isolation Topology</string>
+    <string name="section_quick_actions">Surface Controls</string>
+    <string name="section_live_status">Environment Telemetry</string>
+    <string name="section_split_workbench">Split-Screen Adaptive Workbench</string>
+    <string name="section_compute_engine">Decoupled Background Compute</string>
+    <string name="section_permissive_matrix">Permissive Capability Matrix</string>
+    <string name="section_isolation_policies">Enforced Isolation Policies</string>
+    <string name="section_audit_trace">Arbiter Interception Trace</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_hero_topology">Layered diagram showing Primary window, Bubble sandbox barrier, and Background compute plane</string>
+    <string name="cd_primary_surface">Primary application surface</string>
+    <string name="cd_bubble_surface">Isolated bubble surface</string>
+    <string name="cd_compute_surface">Background compute surface</string>
+    <string name="cd_shield_active">Non-superseding isolation guard active</string>
+    <string name="cd_toggle_job">Toggle compute job execution</string>
+    <string name="cd_remove_job">Remove compute job</string>
+</resources>
